@@ -1,0 +1,5 @@
+{
+  "name": "GDC - Digital Certificate Generator",
+  "description": "A client-side digital certificate generation platform using Firebase for storage and React for the UI. Supports CSV data import, custom PDF designs, and dynamic landing pages.",
+  "requestFramePermissions": []
+}
